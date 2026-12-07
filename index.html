@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ff7a59">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Nudgy</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="icons/icon-192.png" alt="" width="28" height="28"><span>Nudgy</span></div>
+  <div class="hello" id="hello"></div>
+  <button class="icon-btn" id="refresh" aria-label="Refresh">⟳</button>
+</header>
+<main id="main" tabindex="-1"><div class="loading">Warming up…</div></main>
+<nav class="tabs" id="tabs">
+  <button data-view="now" class="on"><span>☀️</span>Now</button>
+  <button data-view="all"><span>🗂️</span>All</button>
+  <button data-view="waiting"><span>⏳</span>Waiting</button>
+  <button data-view="done"><span>🎉</span>Done</button>
+</nav>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
